@@ -1,3 +1,3 @@
 Welcome to the Spotify-Clone wiki!
 
-# Spotify Live[(spotify-live)]
+# Spotify Live[](spotify-live)
