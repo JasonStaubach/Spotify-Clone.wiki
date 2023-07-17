@@ -46,3 +46,13 @@
 | albumId           | int       |                  |
 | releaseDate       | string    | not null, date   |
 | tags              | array     |                  |
+
+## Playlist Table
+
+| Column Name | Data Type | details                   |
+|-------------|-----------|---------------------------|
+| Id          | int       | not null, unique, indexed |
+| name        | string    | not null                  |
+| ownerId     | string    | not null                  |
+| songIds     | array     | not null                  |
+| public      | boolean   | true                      |
