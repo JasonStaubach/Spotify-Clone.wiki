@@ -26,8 +26,7 @@ entities: {
    23,45
   ],
   songFile: 'url-goes-here',
-  albumId: 59 (optional),
-  albumCover: 'album-cover-url'
+  albumId: 59,
   release-date: 'July 15th, 1994',
   tags: [
    soul, 1990s, pop, wistful, british
@@ -58,6 +57,7 @@ entities: {
   ],
   name: "Seal 2",
   release-date: 'March 10th, 1995',
+  albumCover: 'album-cover-url'
   album-img: "album-url",
  } 
  Likes: {
