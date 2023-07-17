@@ -52,7 +52,12 @@ entities: {
  albums: {
   id: 59,
   artistId: 35,
-  name: "Seal 2"
+  featuredArtistIds: [
+  345,234,11,65,61
+  ],
+  name: "Seal 2",
+  release-date: 'March 10th, 1995',
+  album-img: "album-url",
  } 
  Likes: {
   1:{
