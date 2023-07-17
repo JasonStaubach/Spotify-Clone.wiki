@@ -4,6 +4,8 @@ entities: {
   3: {
    userId: 3,
    Username: 'familyUsername',
+   password-digest: example-text,
+   region: USA
     profile: {
      profileId: A, //userId + a char
      name: 'Jared',
@@ -12,9 +14,7 @@ entities: {
      ],
      profile-img: 'link-goes-here',
      description: 'hi, im jared'
-    },
-   password-digest: example-text,
-   region: USA
+    }
   }
  }
  songs: {
