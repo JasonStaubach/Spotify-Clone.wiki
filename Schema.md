@@ -21,4 +21,4 @@
 | profile-img   | string    | allow null                                |
 | discription   | string    | allow null     
 
-## Songs table
+## Songs Table
