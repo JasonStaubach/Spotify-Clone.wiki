@@ -5,7 +5,8 @@ entities: {
    userId: 3,
    Username: 'familyUsername',
    password-digest: example-text,
-   region: USA
+   session-token: example-text,
+   region: USA,
     profile: {
      profileId: A, //userId + a char
      name: 'Jared',
