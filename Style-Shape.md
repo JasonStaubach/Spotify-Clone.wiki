@@ -5,11 +5,17 @@ entities: {
     profile: {
      id: 1,
      name: 'Jared',
-     likedSongs: [
-      5,3,5634,2342,123,1267,56,12
-     ],
      favoritedSongs: [
       412,345,23,123
+     ],
+     listenedSongs: [
+      2345,234,12,65,236,23,23,23,23,23,56,234,234
+     ],
+     followers: [
+      34,23,1
+     ],
+     following: [
+      54,2,125,23
      ]
     }
   }
@@ -25,6 +31,9 @@ entities: {
   id: 35,
   name: "Seal",
   description: "wrote kiss from a rose"
+  followers: [
+   34535,21345,23,123,324,234,2,2234
+  ]
  }
  playlists: {
   id: 234,
@@ -40,5 +49,12 @@ entities: {
   artistId: 35,
   name: "Seal 2"
  } 
+ songLikes: {
+  1:{
+   id: 1,
+   userId: 3-1,
+   songId: 34
+  }
+ }
 }
 ```
