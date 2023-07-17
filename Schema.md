@@ -33,3 +33,16 @@
 | albumId           | int       |                  |
 | releaseDate       | string    | not null, date   |
 | tags              | array     |                  |
+
+## Artist Table
+
+| Column Name       | Data Type | details          |
+|-------------------|-----------|------------------|
+| Id                | int       | not null, unique |
+| Name              | string    | not null         |
+| authorId          | int       | not null         |
+| featuredArtistIds | array     |                  |
+| songFile          | string    | not null         |
+| albumId           | int       |                  |
+| releaseDate       | string    | not null, date   |
+| tags              | array     |                  |
