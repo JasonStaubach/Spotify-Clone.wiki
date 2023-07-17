@@ -4,7 +4,7 @@ Welcome to the Spotify-Clone wiki!
 
 ## [Feature List](Feature-List)
 
-## [Style Sheet](Style-Sheet)
+## [Style Shape](Style-Shape)
 
 
 
