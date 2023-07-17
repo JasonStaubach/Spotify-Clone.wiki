@@ -72,6 +72,7 @@ entities: {
  }
  
  followTable: {
+  Id: 51,
   userId: 3A,
   followType: [user, artist],
   followedId: 34
