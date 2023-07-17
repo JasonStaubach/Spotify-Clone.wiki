@@ -68,3 +68,21 @@
 | releaseDate      | string    | date                      |
 | albumCover       | string    |                           |
 | albumDescription | string    |                           |
+
+## Like Table
+
+| Column Name | Data Type | details                                       |
+|-------------|-----------|-----------------------------------------------|
+| Id          | int       | not null, unique, indexed                     |
+| userId      | string    | not null                                      |
+| likeTypes   | string    | not null, included in {song, album, playlist} |
+| likedId     | int       | not null                                      |
+
+## Follow Table
+
+| Column Name  | Data Type | details                              |
+|--------------|-----------|--------------------------------------|
+| Id           | int       | not null, unique                     |
+| userId       | string    | not null                             |
+| followedType | string    | not null, included in {user, artist} |
+| followedId   | string    | not null                             |
