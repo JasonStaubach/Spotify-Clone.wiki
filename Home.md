@@ -6,6 +6,7 @@ Welcome to the Spotify-Clone wiki!
 
 ## [Style Shape](Style-Shape)
 
+## [Schema](Schema)
 
 
 
