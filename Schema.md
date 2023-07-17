@@ -56,3 +56,15 @@
 | ownerId     | string    | not null                  |
 | songIds     | array     | not null                  |
 | public      | boolean   | true                      |
+
+## Album Table
+
+| Column Name      | Data Type | details                   |
+|------------------|-----------|---------------------------|
+| Id               | int       | not null, unique, indexed |
+| artistId         | int       | not null                  |
+| featuredArtistId | array     |                           |
+| name             | string    | not null                  |
+| releaseDate      | string    | date                      |
+| albumCover       | string    |                           |
+| albumDescription | string    |                           |
