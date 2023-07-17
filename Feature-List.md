@@ -7,7 +7,7 @@
     -Demo user to login and try site, has 2 profiles as demo
     -Users cannot listen to music / make playlists without logging in
 
-### 3. Songs / Albums (2 Days)
+### 3. Songs / Albums (2-3 Days)
     -Users can listen to songs
     -Songs are put into albums optionally
     -Songs will continue to play as you move through sites
