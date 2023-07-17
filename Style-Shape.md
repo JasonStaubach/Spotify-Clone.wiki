@@ -50,6 +50,7 @@ entities: {
   public: true
   }
  albums: {
+ 59: {
   id: 59,
   artistId: 35,
   featuredArtistIds: [
@@ -59,6 +60,7 @@ entities: {
   release-date: 'March 10th, 1995',
   album-cover: 'album-cover-url'
   album-description: "im a seal album"
+ }
  } 
  Likes: {
   1:{
