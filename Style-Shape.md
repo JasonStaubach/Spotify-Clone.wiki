@@ -57,8 +57,8 @@ entities: {
   ],
   name: "Seal 2",
   release-date: 'March 10th, 1995',
-  albumCover: 'album-cover-url'
-  album-img: "album-url",
+  album-cover: 'album-cover-url'
+  album-description: "im a seal album"
  } 
  Likes: {
   1:{
