@@ -8,5 +8,7 @@ Welcome to the Spotify-Clone wiki!
 
 ## [Schema](Schema)
 
+## [Backend Routes](Backend-Routes)
+
 
 
