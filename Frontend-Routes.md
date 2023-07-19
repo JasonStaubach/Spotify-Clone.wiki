@@ -1,12 +1,21 @@
 * `/`
-> Cover Page
+  * Cover Page
 
 * `/login`
-> Session Form
+  *  SessionForm
 
 * `/feed`
-> SongIndex
+  *  SongIndex
+  *  AlbumIndex
 
-> AlbumIndex
+*`/search`
+  *Search?(not sure what to call this yet)
 
 * `users/:userId`
+  * Playlists from User
+
+* `artists/:artistId`
+  * ArtistSongsIndex
+  * ArtistPlaylistIndex
+  * ArtistShow
+
