@@ -9,7 +9,7 @@
   *  AlbumIndex
 
 * `/search`
-  *Search?(not sure what to call this yet)
+  * Search?(not sure what to call this yet)
 
 * `users/:userId`
   * Playlists from User
