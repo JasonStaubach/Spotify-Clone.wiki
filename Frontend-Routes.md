@@ -8,7 +8,7 @@
   *  SongIndex
   *  AlbumIndex
 
-*`/search`
+* `/search`
   *Search?(not sure what to call this yet)
 
 * `users/:userId`
