@@ -4,6 +4,9 @@
 * `/login`
   *  SessionForm
 
+* `/signup`
+  * NewSessionForm
+
 * `/feed`
   *  SongIndex
   *  AlbumIndex
