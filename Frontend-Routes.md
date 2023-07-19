@@ -22,5 +22,6 @@
 * `artists/:artistId`
   * ArtistSongsIndex
   * ArtistPlaylistIndex
+  * ArtistAlbumIndex
   * ArtistShow
 
