@@ -7,6 +7,7 @@
 * `/feed`
   *  SongIndex
   *  AlbumIndex
+  *  ArtistIndex
 
 * `/search`
   * Search?(not sure what to call this yet)
