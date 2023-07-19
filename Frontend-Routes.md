@@ -17,6 +17,7 @@
 
 * `users/:userId`
   * Playlists from User
+  * UserShow
 
 * `artists/:artistId`
   * ArtistSongsIndex
