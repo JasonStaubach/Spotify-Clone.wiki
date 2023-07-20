@@ -28,16 +28,11 @@
 ### `albums`
 * `GET /api/albums` - returns list of albums, sorted by artist or title slice of state in search
 * `GET /api/albums/:id` - returns that album
-* `POST /api/albums` - make album
-* `PATCH /api/albums/:id` - edit album
-* `DELETE /api/albums/:id` - delete album
+
 
 ### `songs`
 * `GET /api/songs` - returns list of songs, sorted by artist, title, or album slice of state in search
 * `GET /api/songs/:id` - returns that song
-* `POST /api/songs` - make song
-* `PATCH /api/songs/:id` - edit song
-* `DELETE /api/songs/:id` - delete song
 
 ### `search`
 custom route `GET /api/search` - returns song, album, playlists
