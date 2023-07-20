@@ -13,7 +13,7 @@
   *  ArtistIndex
 
 * `/search`
-  * SearchComponent
+  * SearchResultComponent
 
 * `users/:userId`
   * Playlists from User
