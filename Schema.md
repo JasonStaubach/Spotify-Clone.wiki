@@ -55,10 +55,6 @@
 |-------------------|-----------|------------------|
 | id                | int       | not null, unique |
 | Name              | string    | not null         |
-| author_id          | int       | not null         |
-| featured_artist_ids | array     |                  |
-| song_file          | string    | not null         |
-| album_id           | int       |                  |
 | tags              | array     |                  |
 
 * index on author_id
