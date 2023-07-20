@@ -6,7 +6,10 @@ entities: {
    userId: 3,
    username: 'familyUsername',
    region: USA,
-    profile: {
+   profileId: profile-id
+  }
+ }
+ profile: {
      profileId: A, //userId + a char
      name: 'Jared',
      listenedSongId: [
@@ -15,8 +18,6 @@ entities: {
      profileImg: 'link-goes-here',
      description: 'hi, im jared'
     }
-  }
- }
  songs: {
   id: 34,
   name: 'Kiss From a Rose',
