@@ -60,7 +60,6 @@
 | featured_artist_ids | array     |                  |
 | song_file          | string    | not null         |
 | album_id           | int       |                  |
-| birth_date       | string    | not null, date   |
 | tags              | array     |                  |
 
 * index on author_id
@@ -89,9 +88,8 @@
 | artist_id         | int       | not null                  |
 | featured_artist_id | array     |                           |
 | name             | string    | not null                  |
-| release_date      | string    | date                      |
-| album-cover       | string    |                           |
-| album_description | string    |                           |
+| release_date      | date    | not null                     |
+| description | string    |                           |
 
 * index on id
 * references on artist_id to artists
