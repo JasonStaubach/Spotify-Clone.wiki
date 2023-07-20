@@ -10,6 +10,6 @@ Welcome to the Spotify-Clone wiki!
 
 ## * [Backend Routes](Backend-Routes)
 
-## * [Frontend Routes](Frontend-Routes)
+## *  [Frontend Routes](Frontend-Routes)
 
 
