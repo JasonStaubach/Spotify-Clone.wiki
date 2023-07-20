@@ -6,9 +6,9 @@ Staub-ify is a spotify clone. It allows users to listen to music, order them in 
 ### 1. Hosting, on render
 
 ### 2. User Auth (2 Days)
-    -Users sign in, sign out, make up to 4 profiles per user
-    -Demo user to login and try site, has 2 profiles as demo
-    -Users cannot listen to music / make playlists without logging in
+    - Users sign in, sign out, make up to 4 profiles per user
+    - Demo user to login and try site, has 2 profiles as demo
+    - Users cannot listen to music / make playlists without logging in
 
 ### 3. Songs / Albums (2-3 Days)
     -Users can listen to songs
