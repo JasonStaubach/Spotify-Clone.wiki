@@ -38,3 +38,6 @@
 * `POST /api/songs` - make song
 * `PATCH /api/songs/:id` - edit song
 * `DELETE /api/songs/:id` - delete song
+
+### `search`
+custom route `GET /api/search` - returns song, album, playlists
