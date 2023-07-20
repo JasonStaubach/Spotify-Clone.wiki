@@ -45,6 +45,11 @@
 | release_date       | string    | not null, date   |
 | tags              | array     |                  |
 
+* belongs_to artists
+* has_many featured_artists
+* belongs_to albums
+* (bonus) has_many likes
+
 ## Artist Table
 
 | Column Name       | Data Type | details          |
@@ -55,30 +60,42 @@
 | featured_artist_ids | array     |                  |
 | song_file          | string    | not null         |
 | album_id           | int       |                  |
-| release_date       | string    | not null, date   |
+| birth_date       | string    | not null, date   |
 | tags              | array     |                  |
+
+* index on author_id
+* has_many albums
+* has_many songs
 
 ## Playlist Table
 
 | Column Name | Data Type | details                   |
 |-------------|-----------|---------------------------|
-| Id          | int       | not null, unique, indexed |
+| id          | int       | not null, unique, indexed |
 | name        | string    | not null                  |
 | owner_id     | string    | not null                  |
 | song_ids     | array     | not null                  |
 | public      | boolean   | true                      |
 
+* index on id
+* references on owners_id to users
+* references on songs_id to song
+
 ## Album Table
 
 | Column Name      | Data Type | details                   |
 |------------------|-----------|---------------------------|
-| Id               | int       | not null, unique, indexed |
+| id               | int       | not null, unique, indexed |
 | artist_id         | int       | not null                  |
 | featured_artist_id | array     |                           |
 | name             | string    | not null                  |
 | release_date      | string    | date                      |
 | album-cover       | string    |                           |
 | album_description | string    |                           |
+
+* index on id
+* references on artist_id to artists
+* references on featured_artist_id to artists
 
 # Bonus Features
 
