@@ -11,6 +11,11 @@
 | profiles        | object    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 
+* index on username
+* index on email
+* index on session token
+* has_many profiles
+
 ## Profiles Table
 
 | Column Name   | Data Type | details                                   |
@@ -20,6 +25,10 @@
 | listened_songs | Array     | array of songId ints                      |
 | profile_img   | string    | allow null                                |
 | description   | string    | allow null     
+* has_many playlists
+* has_many likes
+* index on porfile_id
+* belongs_to user
 
 ## Songs Table
 
