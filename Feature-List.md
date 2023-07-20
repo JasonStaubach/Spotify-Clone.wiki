@@ -1,3 +1,6 @@
+Staub-ify is a spotify clone. It allows users to listen to music, order them in playlists, and like whatever you please
+
+
 ## Feature List
 
 ### 1. Hosting, on render
