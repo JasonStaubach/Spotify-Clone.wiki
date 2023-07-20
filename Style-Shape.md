@@ -72,9 +72,15 @@ entities: {
  }
  
  followTable: {
-  Id: 51,
+  id: 51,
   userId: 3A,
   followType: [user, artist],
   followedId: 34
 }
+errors: {
+ login: ["Incorrect username/password combination"],
+ songForm: ["Song cannot be blank"],
+ playlists: ["Playlists cannot be empty"],
+  },
+session: { currentUserId: 34 }
 ```
