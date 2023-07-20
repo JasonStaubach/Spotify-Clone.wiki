@@ -1,4 +1,5 @@
-```javascript...
+```js
+{
 entities: {
  users: {
   3: {
@@ -83,4 +84,5 @@ errors: {
  playlists: ["Playlists cannot be empty"],
   },
 session: { currentUserId: 34 }
+}
 ```
