@@ -40,10 +40,9 @@
 | Name              | string    | not null         |
 | author_id          | int       | not null         |
 | featured_artist_ids | array     |                  |
-| song_file          | string    | not null         |
 | album_id           | int       |                  |
-| release_date       | string    | not null, date   |
-| tags              | array     |                  |
+| release_date       | date | not null     |
+| tags              | reference |  bonus feature            |
 
 * belongs_to artists
 * has_many featured_artists
