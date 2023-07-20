@@ -5,7 +5,7 @@ Welcome to the Staubify wiki!
  [Staubify Live](spotify-live)
 
 *  [Feature List](Feature-List)
-*  [Style Shape](Style-Shape)
+*  [Sample State](Sample-State)
 *  [Schema](Schema)
 *  [Backend Routes](Backend-Routes)
 *  [Frontend Routes](Frontend-Routes)
