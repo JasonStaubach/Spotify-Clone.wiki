@@ -73,8 +73,10 @@
 | id          | int       | not null, unique, indexed |
 | name        | string    | not null                  |
 | owner_id     | string    | not null                  |
-| song_ids     | array     | not null                  |
+| playlist_songs     | array     | not null  (joins table)                |
 | public      | boolean   | true                      |
+
+
 
 * index on id
 * references on owners_id to users
