@@ -10,7 +10,7 @@
 * `POST /api/users` - sign up
 
 ### `artists`
-* `GET /api/artists` - returns artist information for the Search feature
+* `GET /api/artists` - returns artist information for the Search feature  #part of search
 * `GET /api/artists/:id` -returns that artists info, songs, albums
 
 ### `session`
