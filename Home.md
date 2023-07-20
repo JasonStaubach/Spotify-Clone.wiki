@@ -1,17 +1,13 @@
-Welcome to the Spotify-Clone wiki!
+Welcome to the Staubify wiki!
 
 # Staubify Design Documents
 
- [Spotify Live](spotify-live)
+ [Staubify Live](spotify-live)
 
 *  [Feature List](Feature-List)
-
 *  [Style Shape](Style-Shape)
-
 *  [Schema](Schema)
-
 *  [Backend Routes](Backend-Routes)
-
 *  [Frontend Routes](Frontend-Routes)
 
 
