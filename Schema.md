@@ -6,9 +6,7 @@
 |-----------------|-----------|---------------------------|
 | user_id          | integer   | not null, primary key     |
 | username        | string    | not null, unique          |
-| password_digest | string    | not null                  |
-| region          | string    | not null                  |
-| profiles        | object    | not null                  |
+| password_digest | string    | not null                  |      |
 | session_token   | string    | not null, indexed, unique |
 
 
@@ -21,7 +19,7 @@
 
 | Column Name   | Data Type | details                                   |
 |---------------|-----------|-------------------------------------------|
-| profile_id     | string    | not null, unique //is userId + char(a..d) |
+| user_id     | string    | not null, unique  |
 | name          | string    | not null                                  |
 | listened_songs | Array     | array of songId ints                      |
 | profile_img   | string    | allow null                                |
