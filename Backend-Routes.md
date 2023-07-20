@@ -1,7 +1,7 @@
 # Backend Routes
 
 ## HTML
-* `GET /` - StaticPagesController#FrontendIndex
+* `GET /` - `StaticPagesController#FrontendIndex`
 
 ## API Endpoints
 
