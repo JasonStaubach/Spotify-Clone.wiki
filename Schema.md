@@ -4,47 +4,47 @@
 
 | Column Name     | Data Type | details                   |
 |-----------------|-----------|---------------------------|
-| userId          | integer   | not null, primary key     |
+| user_id          | integer   | not null, primary key     |
 | username        | string    | not null, unique          |
-| password-digest | string    | not null                  |
-| Region          | string    | not null                  |
-| Profiles        | object    | not null                  |
-| session-token   | string    | not null, indexed, unique |
+| password_digest | string    | not null                  |
+| region          | string    | not null                  |
+| profiles        | object    | not null                  |
+| session_token   | string    | not null, indexed, unique |
 
 ## Profiles Table
 
 | Column Name   | Data Type | details                                   |
 |---------------|-----------|-------------------------------------------|
-| ProfileId     | string    | not null, unique //is userId + char(a..d) |
+| profile_id     | string    | not null, unique //is userId + char(a..d) |
 | name          | string    | not null                                  |
-| listenedSongs | Array     | array of songId ints                      |
-| profile-img   | string    | allow null                                |
-| discription   | string    | allow null     
+| listened_songs | Array     | array of songId ints                      |
+| profile_img   | string    | allow null                                |
+| description   | string    | allow null     
 
 ## Songs Table
 
 | Column Name       | Data Type | details          |
 |-------------------|-----------|------------------|
-| Id                | int       | not null, unique |
+| id                | int       | not null, unique |
 | Name              | string    | not null         |
-| authorId          | int       | not null         |
-| featuredArtistIds | array     |                  |
-| songFile          | string    | not null         |
-| albumId           | int       |                  |
-| releaseDate       | string    | not null, date   |
+| author_id          | int       | not null         |
+| featured_artist_ids | array     |                  |
+| song_file          | string    | not null         |
+| album_id           | int       |                  |
+| release_date       | string    | not null, date   |
 | tags              | array     |                  |
 
 ## Artist Table
 
 | Column Name       | Data Type | details          |
 |-------------------|-----------|------------------|
-| Id                | int       | not null, unique |
+| id                | int       | not null, unique |
 | Name              | string    | not null         |
-| authorId          | int       | not null         |
-| featuredArtistIds | array     |                  |
-| songFile          | string    | not null         |
-| albumId           | int       |                  |
-| releaseDate       | string    | not null, date   |
+| author_id          | int       | not null         |
+| featured_artist_ids | array     |                  |
+| song_file          | string    | not null         |
+| album_id           | int       |                  |
+| release_date       | string    | not null, date   |
 | tags              | array     |                  |
 
 ## Playlist Table
@@ -53,8 +53,8 @@
 |-------------|-----------|---------------------------|
 | Id          | int       | not null, unique, indexed |
 | name        | string    | not null                  |
-| ownerId     | string    | not null                  |
-| songIds     | array     | not null                  |
+| owner_id     | string    | not null                  |
+| song_ids     | array     | not null                  |
 | public      | boolean   | true                      |
 
 ## Album Table
@@ -62,12 +62,12 @@
 | Column Name      | Data Type | details                   |
 |------------------|-----------|---------------------------|
 | Id               | int       | not null, unique, indexed |
-| artistId         | int       | not null                  |
-| featuredArtistId | array     |                           |
+| artist_id         | int       | not null                  |
+| featured_artist_id | array     |                           |
 | name             | string    | not null                  |
-| releaseDate      | string    | date                      |
-| albumCover       | string    |                           |
-| albumDescription | string    |                           |
+| release_date      | string    | date                      |
+| album-cover       | string    |                           |
+| album_description | string    |                           |
 
 # Bonus Features
 
@@ -75,16 +75,16 @@
 
 | Column Name | Data Type | details                                       |
 |-------------|-----------|-----------------------------------------------|
-| Id          | int       | not null, unique, indexed                     |
-| userId      | string    | not null                                      |
-| likeTypes   | string    | not null, included in {song, album, playlist} |
-| likedId     | int       | not null                                      |
+| id          | int       | not null, unique, indexed                     |
+| user_id      | string    | not null                                      |
+| like_types   | string    | not null, included in {song, album, playlist} |
+| liked_id     | int       | not null                                      |
 
 ## Follow Table
 
 | Column Name  | Data Type | details                              |
 |--------------|-----------|--------------------------------------|
-| Id           | int       | not null, unique                     |
-| userId       | string    | not null                             |
-| followedType | string    | not null, included in {user, artist} |
-| followedId   | string    | not null                             |
+| id           | int       | not null, unique                     |
+| user_id       | string    | not null                             |
+| followed_type | string    | not null, included in {user, artist} |
+| followed_id   | string    | not null                             |
