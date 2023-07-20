@@ -3,9 +3,9 @@ entities: {
  users: {
   3: {
    userId: 3,
-   Username: 'familyUsername',
-   password-digest: example-text,
-   session-token: example-text,
+   username: 'familyUsername',
+   passwordDigest: example-text,
+   sessionToken: example-text,
    region: USA,
     profile: {
      profileId: A, //userId + a char
