@@ -1,3 +1,10 @@
+# Backend Routes
+
+## HTML
+* `GET /` - StaticPagesController#FrontendIndex
+
+## API Endpoints
+
 `Users`
 * `GET /api/users` - returns the user information of displayed songs/albums for the Search feature
 * `POST /api/users` - sign up
