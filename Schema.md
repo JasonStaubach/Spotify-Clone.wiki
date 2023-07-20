@@ -69,6 +69,8 @@
 | albumCover       | string    |                           |
 | albumDescription | string    |                           |
 
+# Bonus Features
+
 ## Like Table
 
 | Column Name | Data Type | details                                       |
