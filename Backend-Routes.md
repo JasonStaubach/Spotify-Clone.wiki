@@ -4,7 +4,7 @@
 
 `Artists`
 * `GET /api/artists` - returns artist information for the Search feature
-* `GET /api/artists/:artistId` -returns that artists info, songs, albums
+* `GET /api/artists/:id` -returns that artists info, songs, albums
 
 `Session`
 * `GET /api/session` - restore session
@@ -13,21 +13,21 @@
 
 `Playlists`
 * `GET /api/playlists` - returns list of playlists, sorted by user or title slice of state in search
-* `GET /api/playlists/:playlistId` - returns that playlist
+* `GET /api/playlists/:id` - returns that playlist
 * `POST /api/playlists` - make playlist
-* `PATCH /api/playlists/:playlistId` - edit playlist
-* `DELETE /api/playlists/:playlistId` - delete playlist
+* `PATCH /api/playlists/:id` - edit playlist
+* `DELETE /api/playlists/:id` - delete playlist
 
 `Albums`
 * `GET /api/albums` - returns list of albums, sorted by artist or title slice of state in search
-* `GET /api/albums/:albumId` - returns that album
+* `GET /api/albums/:id` - returns that album
 * `POST /api/albums` - make album
-* `PATCH /api/albums/:albumId` - edit album
-* `DELETE /api/albums/:albumId` - delete album
+* `PATCH /api/albums/:id` - edit album
+* `DELETE /api/albums/:id` - delete album
 
 `Songs`
 * `GET /api/songs` - returns list of songs, sorted by artist, title, or album slice of state in search
-* `GET /api/songs/:songId` - returns that song
+* `GET /api/songs/:id` - returns that song
 * `POST /api/songs` - make song
-* `PATCH /api/songs/:songId` - edit song
-* `DELETE /api/songs/:songId` - delete song
+* `PATCH /api/songs/:id` - edit song
+* `DELETE /api/songs/:id` - delete song
