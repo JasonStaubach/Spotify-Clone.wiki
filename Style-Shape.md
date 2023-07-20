@@ -13,7 +13,7 @@ entities: {
      listenedSongId: [
       2345,234,12,65,236,23,23,23,23,23,56,234,234
      ],
-     profile-img: 'link-goes-here',
+     profileImg: 'link-goes-here',
      description: 'hi, im jared'
     }
   }
@@ -27,7 +27,7 @@ entities: {
   ],
   songFile: 'url-goes-here',
   albumId: 59,
-  release-date: 'July 15th, 1994',
+  releaseDate: 'July 15th, 1994',
   tags: [
    soul, 1990s, pop, wistful, british
   ]
@@ -37,7 +37,7 @@ entities: {
   name: "Seal",
   description: "wrote kiss from a rose"
   birthday: 'January 43, 1969',
-  background-url: 'picture-of-seal',
+  backgroundUrl: 'picture-of-seal',
   verified: true
  }
  playlists: {
@@ -57,9 +57,9 @@ entities: {
   345,234,11,65,61
   ],
   name: "Seal 2",
-  release-date: 'March 10th, 1995',
-  album-cover: 'album-cover-url'
-  album-description: "im a seal album"
+  releaseDate: 'March 10th, 1995',
+  albumCover: 'album-cover-url'
+  albumDescription: "im a seal album"
  }
  } 
  Likes: {
