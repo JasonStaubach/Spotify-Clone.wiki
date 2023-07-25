@@ -1,29 +1,29 @@
 # Frontend Routes
 
 * `/`
-  * Cover Page
+  * `Cover Page`
 
 * `/login`
-  *  SessionForm
+  *  `SessionForm`
 
 * `/signup`
-  * NewSessionForm
+  * `NewSessionForm`
 
 * `/feed`
-  *  SongIndex
-  *  AlbumIndex
-  *  ArtistIndex
+  *  `SongIndex`
+  *  `AlbumIndex`
+  *  `ArtistIndex`
 
 * `/search`
-  * SearchResultComponent
+  * `SearchResultComponent`
 
 * `users/:userId`
-  * Playlists from User
-  * UserShow
+  * `PlaylistsUserComponent`
+  * `UserShow`
 
 * `artists/:artistId`
-  * ArtistSongsIndex
-  * ArtistPlaylistIndex
-  * ArtistAlbumIndex
-  * ArtistShow
+  * `ArtistSongsIndex`
+  * `ArtistPlaylistIndex`
+  * `ArtistAlbumIndex`
+  * `ArtistShow`
 
