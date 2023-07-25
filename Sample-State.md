@@ -25,7 +25,6 @@ entities: {
   featuredArtistIds: [
    23,45
   ],
-  songFile: 'url-goes-here',
   albumId: 59,
   releaseDate: 'July 15th, 1994',
   tags: [
@@ -36,19 +35,19 @@ entities: {
   id: 35,
   name: "Seal",
   description: "wrote kiss from a rose"
-  birthday: 'January 43, 1969',
-  backgroundUrl: 'picture-of-seal',
   verified: true
  }
  playlists: {
   id: 234,
-  ownerId: 3A,
+  ownerId: 31,
   name: "test playlist"
-  songIds : [
-   54, 234,12,1
-  ],
+  playlistId: 12
   public: true
   }
+ playlistJoins{
+  songId:12
+  playlistId:31
+ }
  albums: {
  59: {
   id: 59,
@@ -58,14 +57,13 @@ entities: {
   ],
   name: "Seal 2",
   releaseDate: 'March 10th, 1995',
-  albumCover: 'album-cover-url'
   albumDescription: "im a seal album"
  }
  } 
  Likes: {
   1:{
    id: 1,
-   userId: 3A,
+   userId: 3,
    likeTypes: [song, album, playlist],
    likedId: 34
   }
@@ -73,7 +71,7 @@ entities: {
  
  followTable: {
   id: 51,
-  userId: 3A,
+  userId: 3,
   followType: [user, artist],
   followedId: 34
 }
