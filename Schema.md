@@ -1,6 +1,6 @@
 # Spotify Schema
 
-## User Table
+## Users
 
 | Column Name     | Data Type | details                   |
 |-----------------|-----------|---------------------------|
@@ -17,22 +17,21 @@
 * index on session token
 * has_many profiles
 
-## Profiles Table
+## Profiles
 
 | Column Name   | Data Type | details                                   |
 |---------------|-----------|-------------------------------------------|
 | user_id     | string    | not null, unique  |
 | name          | string    | not null                                  |
 | listened_songs | Array     | array of songId ints                      |
-| profile_img   | string    | allow null                                |
-| description   | string    | allow null     
+
 
 * has_many playlists
 * has_many likes
-* index on porfile_id
+* index on profile_id
 * belongs_to user
 
-## Songs Table
+## Songs
 
 | Column Name       | Data Type | details          |
 |-------------------|-----------|------------------|
@@ -49,7 +48,7 @@
 * belongs_to albums
 * (bonus) has_many likes
 
-## Artist Table
+## Artists
 
 | Column Name       | Data Type | details          |
 |-------------------|-----------|------------------|
@@ -61,23 +60,32 @@
 * has_many albums
 * has_many songs
 
-## Playlist Table
+## Playlists
 
 | Column Name | Data Type | details                   |
 |-------------|-----------|---------------------------|
 | id          | int       | not null, unique, indexed |
 | name        | string    | not null                  |
 | owner_id     | string    | not null                  |
-| playlist_songs     | array     | not null  (joins table)                |
 | public      | boolean   | true                      |
-
-
 
 * index on id
 * references on owners_id to users
 * references on songs_id to song
 
-## Album Table
+## PlaylistJoins
+
+
+| Column Name      | Data Type | details                   |
+|------------------|-----------|---------------------------|
+| id               | int       | not null, unique, indexed |
+| playlistId | int | not null|
+| songId | int | not null|
+
+* has_many playlists
+*has_many songs
+
+## Albums
 
 | Column Name      | Data Type | details                   |
 |------------------|-----------|---------------------------|
@@ -94,7 +102,7 @@
 
 # Bonus Features
 
-## Like Table
+## Likes
 
 | Column Name | Data Type | details                                       |
 |-------------|-----------|-----------------------------------------------|
@@ -103,7 +111,7 @@
 | like_types   | string    | not null, included in {song, album, playlist} |
 | liked_id     | int       | not null                                      |
 
-## Follow Table
+## Follows
 
 | Column Name  | Data Type | details                              |
 |--------------|-----------|--------------------------------------|
